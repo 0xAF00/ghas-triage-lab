@@ -12,6 +12,7 @@ En el KB del agente, este repo pertenece a `APP-LAB` (tier 1, expuesta a interne
 | `/diagnostico` | CWE-78 | `py/command-line-injection` |
 | `/vista-previa` | CWE-918 | `py/full-ssrf` |
 | `/descargas` | CWE-22 | `py/path-injection` |
+| `/movimientos` (PR de prueba: `movimientos.py` → `repositorio.py`) | CWE-89 | `py/sql-injection`, detectada en el PR antes del merge |
 | `requirements.txt` | — | Dependabot: Flask, requests y PyYAML |
 
 ## Buscadores y herramientas reales

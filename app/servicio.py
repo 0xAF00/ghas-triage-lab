@@ -11,6 +11,10 @@ import requests
 from flask import Flask, request
 
 app = Flask(__name__)
+
+from app.movimientos import bp as movimientos_bp  # noqa: E402
+
+app.register_blueprint(movimientos_bp)
 BASE = "/srv/reportes"
 
 
